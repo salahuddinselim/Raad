@@ -1,0 +1,47 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!--
+        The Raad "streak bolt" logo, drawn on a 256 × 256 grid: a forward-leaning lightning bolt with gold speed
+        streaks trailing behind it, on a spruce-to-lime tile. It's already moving: blazing fast.
+        design/logo/raad-bolt.svg is the same artwork; design/logo/render.ps1 renders both marks below to the icons.
+    -->
+
+    <LinearGradientBrush x:Key="LogoTile" StartPoint="0,1" EndPoint="1,0">
+        <GradientStop Color="#0A5A48" Offset="0"/>
+        <GradientStop Color="#23A07C" Offset="0.55"/>
+        <GradientStop Color="#8EDF86" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="LogoStreak" Color="#FFD75E"/>
+
+    <Geometry x:Key="LogoTileShape">M72,16 H184 A56,56 0 0 1 240,72 V184 A56,56 0 0 1 184,240 H72 A56,56 0 0 1 16,184 V72 A56,56 0 0 1 72,16 Z</Geometry>
+    <Geometry x:Key="LogoBolt">M183.5,48.1 L130.2,125 L162.8,125 L148.7,207.9 L204.2,128 L170.2,128 Z</Geometry>
+    <RectangleGeometry x:Key="LogoStreak1" Rect="63.6,82.1,77,14.8" RadiusX="7.4" RadiusY="7.4"/>
+    <RectangleGeometry x:Key="LogoStreak2" Rect="51.8,117.6,65.1,14.8" RadiusX="7.4" RadiusY="7.4"/>
+    <RectangleGeometry x:Key="LogoStreak3" Rect="75.5,153.2,65.1,14.8" RadiusX="7.4" RadiusY="7.4"/>
+    <!-- 16–24 px, and the bolt used as an icon inside the app ("all clear"). -->
+    <Geometry x:Key="LogoBoltCentered">M146.9,35.1 L85,124.6 L122.8,124.6 L106.5,220.9 L171,128 L131.4,128 Z</Geometry>
+
+    <!-- 32 px and up. -->
+    <DrawingImage x:Key="LogoMark">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="{StaticResource LogoTile}" Geometry="{StaticResource LogoTileShape}"/>
+                <GeometryDrawing Brush="{StaticResource LogoStreak}" Geometry="{StaticResource LogoStreak1}"/>
+                <GeometryDrawing Brush="{StaticResource LogoStreak}" Geometry="{StaticResource LogoStreak2}"/>
+                <GeometryDrawing Brush="{StaticResource LogoStreak}" Geometry="{StaticResource LogoStreak3}"/>
+                <GeometryDrawing Brush="#FFFFFF" Geometry="{StaticResource LogoBolt}"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+
+    <!-- 16 to 24 px: one bold upright bolt, so it still reads in the tray and title bar. -->
+    <DrawingImage x:Key="LogoMarkSmall">
+        <DrawingImage.Drawing>
+            <DrawingGroup>
+                <GeometryDrawing Brush="{StaticResource LogoTile}" Geometry="{StaticResource LogoTileShape}"/>
+                <GeometryDrawing Brush="#FFFFFF" Geometry="{StaticResource LogoBoltCentered}"/>
+            </DrawingGroup>
+        </DrawingImage.Drawing>
+    </DrawingImage>
+</ResourceDictionary>

@@ -2,7 +2,7 @@
 
 <h1 align="center">Raad <sub>رَعْد</sub></h1>
 
-<p align="center">A Windows 11 app that keeps your PC fast on its own, quietly, from the system tray.<br>Version 3.0 · formerly <b>Boost</b></p>
+<p align="center">A Windows 11 app that keeps your PC fast on its own, quietly, from the system tray.<br>Version 3.0.0 · formerly <b>Boost</b></p>
 
 **Raad** (رَعْد) is Arabic for *thunder*: the sound that follows the lightning bolt in the logo. Until version 3.0 the app was called Boost.
 
@@ -33,6 +33,19 @@
 - **Light and dark theme** that follows Windows (or pick one yourself).
 
 Upgrading from 1.0 or 2.0 keeps everything: your settings, activity log, memory history and the startup apps you switched off. See [Upgrading](#upgrading-from-10-or-20).
+
+## Releases
+
+The current release is **v3.0.0** (`dist\RaadSetup-3.0.0.exe`). Versions follow semantic versioning (`MAJOR.MINOR.PATCH`) and every release is tagged in Git as `v<version>`, for example `v3.0.0`. See [CHANGELOG.md](CHANGELOG.md) for the full history.
+
+| Version | Name | Highlights |
+|---|---|---|
+| **3.0.0** | Raad | Renamed from Boost, new logo, animated dashboard, hibernation control |
+| 2.1.0 | Boost | Health score, more cache locations, large-file finder |
+| 2.0.0 | Boost | Dashboard, live charts, preinstalled apps, uninstaller, themes |
+| 1.0.0 | Boost | First release |
+
+To publish a release: bump the version in the three places listed under [Build from source](#build-from-source), run `.\build.ps1`, commit, tag with `git tag v<version>`, and push with `git push --follow-tags`.
 
 ## What it does on its own
 
@@ -196,4 +209,3 @@ The mark is a **streak bolt**: a white lightning bolt leaning forward, with thre
 | `design/logo/bolt/` | The three concepts it was chosen from |
 
 After changing `Logo.xaml`, run `powershell -File design\logo\render.ps1` to re-render the PNGs and `raad.ico`.
-# Raad

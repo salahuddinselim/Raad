@@ -1,0 +1,56 @@
+<Window x:Class="Raad.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Raad"
+        Title="Raad" Width="1200" Height="820" MinWidth="980" MinHeight="620"
+        WindowStartupLocation="CenterScreen" Icon="Assets/raad.ico"
+        Background="{DynamicResource Canvas}" Foreground="{DynamicResource Ink}"
+        FontFamily="Segoe UI" FontSize="14" UseLayoutRounding="True" TextOptions.TextFormattingMode="Display">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="232"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Navigation rail -->
+        <DockPanel Margin="10,8,10,12">
+            <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="12,6,0,18">
+                <!-- The bolt logo, drawn as vectors so it can strike in and its streaks can whoosh (MainWindow.xaml.cs). -->
+                <Viewbox Width="26" Height="26">
+                    <Canvas Width="256" Height="256">
+                        <Path Data="{StaticResource LogoTileShape}" Fill="{StaticResource LogoTile}"/>
+                        <Path x:Name="Streak1" Data="{StaticResource LogoStreak1}" Fill="{StaticResource LogoStreak}"><Path.RenderTransform><TranslateTransform/></Path.RenderTransform></Path>
+                        <Path x:Name="Streak2" Data="{StaticResource LogoStreak2}" Fill="{StaticResource LogoStreak}"><Path.RenderTransform><TranslateTransform/></Path.RenderTransform></Path>
+                        <Path x:Name="Streak3" Data="{StaticResource LogoStreak3}" Fill="{StaticResource LogoStreak}"><Path.RenderTransform><TranslateTransform/></Path.RenderTransform></Path>
+                        <Path x:Name="Bolt" Data="{StaticResource LogoBolt}" Fill="White" RenderTransformOrigin="0.5,0.5"><Path.RenderTransform><ScaleTransform/></Path.RenderTransform></Path>
+                    </Canvas>
+                </Viewbox>
+                <TextBlock Text="Raad" FontSize="16" FontWeight="SemiBold" Margin="10,0,0,0" VerticalAlignment="Center"/>
+                <!-- The name in Arabic: رَعْد, thunder. -->
+                <TextBlock Text="رَعْد" FontSize="15" Margin="8,0,0,1" VerticalAlignment="Center" FlowDirection="RightToLeft"
+                           Foreground="{DynamicResource InkMuted}" ToolTip="Raad (رَعْد) means thunder in Arabic"/>
+            </StackPanel>
+            <RadioButton DockPanel.Dock="Bottom" x:Name="NavSettings" Style="{StaticResource Nav}" Tag="&#xE713;"
+                         Content="Settings" Checked="Nav_Checked"/>
+            <StackPanel>
+                <RadioButton x:Name="NavOverview" Style="{StaticResource Nav}" Tag="&#xE9D2;" Content="Overview" Checked="Nav_Checked"/>
+                <RadioButton x:Name="NavCleanup" Style="{StaticResource Nav}" Tag="&#xE74D;" Content="Clean up" Checked="Nav_Checked"/>
+                <RadioButton x:Name="NavStartup" Style="{StaticResource Nav}" Tag="&#xE7E8;" Content="Startup &amp; background" Checked="Nav_Checked"/>
+                <RadioButton x:Name="NavActivity" Style="{StaticResource Nav}" Tag="&#xE81C;" Content="Activity" Checked="Nav_Checked"/>
+            </StackPanel>
+        </DockPanel>
+
+        <!-- Content -->
+        <Border Grid.Column="1" Background="{DynamicResource Content}" BorderBrush="{DynamicResource Hairline}"
+                BorderThickness="1,1,0,0" CornerRadius="8,0,0,0">
+            <Grid>
+                <local:OverviewPage x:Name="Overview"/>
+                <local:CleanupPage x:Name="Cleanup" Visibility="Collapsed"/>
+                <local:StartupPage x:Name="StartupView" Visibility="Collapsed"/>
+                <local:ActivityPage x:Name="Activity" Visibility="Collapsed"/>
+                <local:SettingsPage x:Name="SettingsView" Visibility="Collapsed"/>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

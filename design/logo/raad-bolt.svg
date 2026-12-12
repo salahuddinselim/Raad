@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><title>Raad</title>
+  <defs><linearGradient id="tile" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0A5A48"/><stop offset=".55" stop-color="#23A07C"/><stop offset="1" stop-color="#8EDF86"/></linearGradient></defs>
+  <path fill="url(#tile)" d="M72,16 H184 A56,56 0 0 1 240,72 V184 A56,56 0 0 1 184,240 H72 A56,56 0 0 1 16,184 V72 A56,56 0 0 1 72,16 Z"/>
+  <g fill="#FFD75E"><rect x="63.6" y="82.1" width="77" height="14.8" rx="7.4"/><rect x="51.8" y="117.6" width="65.1" height="14.8" rx="7.4"/><rect x="75.5" y="153.2" width="65.1" height="14.8" rx="7.4"/></g>
+  <path fill="#fff" d="M183.5,48.1 L130.2,125 L162.8,125 L148.7,207.9 L204.2,128 L170.2,128 Z"/>
+</svg>
