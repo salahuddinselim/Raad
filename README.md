@@ -8,9 +8,9 @@
 
 ## Watch the film
 
-<p align="center"><a href="video/raad-film/out/raad-film-web.mp4"><img src="video/raad-film/out/raad-video-cover.jpg" width="900" alt="Play the Raad launch film (0:37)"></a></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/salahuddinselim/Raad@main/video/raad-film/out/raad-film-web.mp4"><img src="video/raad-film/out/raad-video-cover.jpg" width="900" alt="Play the Raad launch film (0:37)"></a></p>
 
-Click the play button to watch Raad take a PC from a health score of 57 to 100 — freeing memory, cleaning caches, turning off hibernation and unwanted startup apps. [Watch the MP4 directly (0:37, 720p)](video/raad-film/out/raad-film-web.mp4).
+Click the play button to watch the 37-second film in your browser — Raad takes a PC from a health score of 57 to 100, freeing memory, cleaning caches, turning off hibernation and unwanted startup apps. [Play the MP4 directly](https://cdn.jsdelivr.net/gh/salahuddinselim/Raad@main/video/raad-film/out/raad-film-web.mp4) ([file in this repo](video/raad-film/out/raad-film-web.mp4), 720p).
 
 ---
 
