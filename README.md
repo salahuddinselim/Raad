@@ -6,6 +6,12 @@
 
 **Raad** (رَعْد) is Arabic for *thunder*: the sound that follows the lightning bolt in the logo. Until version 3.0 the app was called Boost.
 
+## Watch the film
+
+<p align="center"><a href="video/raad-film/out/main.mp4"><img src="video/raad-film/out/raad-video-cover.jpg" width="900" alt="Play the Raad launch film (0:37)"></a></p>
+
+Click the play button to watch Raad take a PC from a health score of 57 to 100 — freeing memory, cleaning caches, turning off hibernation and unwanted startup apps. [Watch the MP4 directly (0:37, 1080p)](video/raad-film/out/main.mp4).
+
 ---
 
 ## What's new in 3.0
@@ -188,6 +194,7 @@ Raad/
 ├── design/logo/             Logo source SVGs and rendered sizes
 ├── docs/DESIGN.md           The design system (colours, type, components), based on Linear's DESIGN.md
 ├── docs/design.md           Original 1.0 design notes
+├── video/raad-film/         Source and final render of the launch film (out/main.mp4)
 ├── build.ps1                One-command build
 └── dist/                    Built installers
 ```
