@@ -5,7 +5,7 @@ publish/
 dist/
 out/
 !video/raad-film/out/
-!video/raad-film/out/main.mp4
+!video/raad-film/out/raad-film-web.mp4
 !video/raad-film/out/raad-video-cover.jpg
 
 # Test and coverage artifacts

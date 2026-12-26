@@ -8,9 +8,9 @@
 
 ## Watch the film
 
-<p align="center"><a href="video/raad-film/out/main.mp4"><img src="video/raad-film/out/raad-video-cover.jpg" width="900" alt="Play the Raad launch film (0:37)"></a></p>
+<p align="center"><a href="video/raad-film/out/raad-film-web.mp4"><img src="video/raad-film/out/raad-video-cover.jpg" width="900" alt="Play the Raad launch film (0:37)"></a></p>
 
-Click the play button to watch Raad take a PC from a health score of 57 to 100 — freeing memory, cleaning caches, turning off hibernation and unwanted startup apps. [Watch the MP4 directly (0:37, 1080p)](video/raad-film/out/main.mp4).
+Click the play button to watch Raad take a PC from a health score of 57 to 100 — freeing memory, cleaning caches, turning off hibernation and unwanted startup apps. [Watch the MP4 directly (0:37, 720p)](video/raad-film/out/raad-film-web.mp4).
 
 ---
 
@@ -194,7 +194,7 @@ Raad/
 ├── design/logo/             Logo source SVGs and rendered sizes
 ├── docs/DESIGN.md           The design system (colours, type, components), based on Linear's DESIGN.md
 ├── docs/design.md           Original 1.0 design notes
-├── video/raad-film/         Source and final render of the launch film (out/main.mp4)
+├── video/raad-film/         Source and renders of the launch film (out/raad-film-web.mp4)
 ├── build.ps1                One-command build
 └── dist/                    Built installers
 ```

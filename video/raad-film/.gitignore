@@ -1,6 +1,6 @@
 node_modules/
 out/*
-!out/main.mp4
+!out/raad-film-web.mp4
 !out/raad-video-cover.jpg
 public/sfx/
 public/music/
